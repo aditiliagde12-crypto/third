@@ -1,0 +1,16 @@
+{% extends "layout.html" %}
+
+{% block title %}Home{% endblock %}
+
+{% block content %}
+<h1>Hello {{ user }}</h1>
+
+<p>Time: {{ time }}</p>
+
+<ul>
+{% for task in tasks %}
+<li>{{ task }}</li>
+{% endfor %}
+</ul>
+
+{% endblock %}
